@@ -1,0 +1,26 @@
+#safe {
+    background: #FFFFFF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    padding: 100px 0px ;
+}
+
+
+#safe h2 {
+    color: var(--color-title);
+    font-weight: bolder;
+    text-align: center;
+    font-size: 45px;
+}
+
+#safe p {
+    font-size: 35px;
+    text-align: center;
+}
+
+#safe ol {
+    list-style: none;
+    text-align: center;
+    font-size: 25px;
+}

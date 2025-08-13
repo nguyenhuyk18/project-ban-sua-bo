@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+@font-face {
+  font-family: Roboto-Regular;
+  src: url(./font/Roboto/static/Roboto-Regular.ttf);
+}
+
+@font-face {
+  font-family: Roboto-Bold;
+  src: url(./font/Roboto/static/Roboto-Bold.ttf);
+}
+
+@font-face {
+  font-family: Roboto-Italic;
+  src: url(./font/Roboto/static/Roboto-Italic.ttf);
+}
+
+@font-face {
+  font-family: Roboto-Light;
+  src: url(./font/Roboto/static/Roboto-Light.ttf);
+}
+
+* {
+  font-family: 'Roboto-Regular' !important;
+}
+
+
+:root {
+  --primary-color: #FFFFFF;
+  --secondary-color:  #FDF6E3;
+  --third-color: #E4C590;
+  --color-text : #4A4A4A;
+  --color-title : #333333;
+  --fourth-color : #fda60e;
+  --fifth-color : #faf5ed;
+  --sixth-color : #ffebc5;
+  scroll-behavior: smooth;
+
+}
+
+
+a {
+  text-decoration: none;
+  /* color: none !important */
+}
+
+a:hover {
+  text-decoration: none !important;
+}

@@ -1,0 +1,58 @@
+#stepcooking {
+        background: #FFFFFF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(135deg, #FFF4D6 0%, #FFFFFF 100% );  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(90deg,#FFF4D6 0%, #FFFFFF 100% ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    padding: 100px 0px ;
+}
+
+#stepcooking h2 {
+    color: var(--color-title);
+    text-align: center;
+    font-weight: bolder;
+    font-size: 45px;
+}
+#stepcooking ul {
+    list-style: none;
+    text-align: center;
+        /* list-style: none; */
+    /* text-align: center; */
+    font-size: 25px;
+}
+#result {
+    padding: 100px 0px;
+    background: #FFFFFF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+#result h2 {
+    color: var(--color-title);
+    text-align: center;
+    font-weight: bolder;
+    font-size: 45px;
+}
+
+#result img {
+    height: 700px;
+    object-fit: contain;
+}
+
+#result figcaption {
+    color : var(--color-text);
+    font-style: italic;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+    #result img {
+        width: 100% !important;
+        object-fit: cover;
+    }
+
+    #result figure {
+        width: 75% !important;
+    }
+}
+

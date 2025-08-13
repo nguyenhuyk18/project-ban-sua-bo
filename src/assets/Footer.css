@@ -1,0 +1,126 @@
+.footer-main {
+    background-color: var(--secondary-color);
+    border-top: 3px solid #fda60e;
+    border-bottom: 3px solid #fda60e;
+}
+
+.footer-main .logo-icon {
+    width: 20%;
+}
+
+.footer-main .logo-icon img {
+    width: 100%;
+}
+
+
+.footer-main .logo-foot i {
+    font-size: 25px;
+    margin-left: 15px;
+}
+
+/* Footer contact list style */
+.footer-list {
+  padding-left: 0;
+}
+
+.footer-list li {
+  margin-bottom: 14px;
+  font-size: 1.07rem;
+  display: flex;
+  align-items: center;
+  background: rgba(228, 197, 144, 0.08);
+  border-radius: 10px;
+  padding: 8px 14px;
+  box-shadow: 0 2px 8px rgba(228, 197, 144, 0.08);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.footer-list li:hover {
+  background: var(--third-color);
+  color: #fff;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(228, 197, 144, 0.18);
+}
+
+.footer-list li a {
+  color: var(--color-title);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  width: 100%;
+  transition: color 0.2s;
+}
+
+.footer-list li a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-list li svg {
+  margin-right: 10px;
+  background: var(--primary-color);
+  border-radius: 50%;
+  padding: 6px;
+  box-shadow: 0 2px 8px rgba(228, 197, 144, 0.12);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.footer-list li:hover svg {
+  background: #fff;
+  transform: scale(1.15) rotate(-8deg);
+}
+
+.footer-list b {
+  font-weight: 600;
+  margin-left: 4px;
+  color: #000;
+}
+
+
+.footer-title {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: var(--third-color);
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0 8px 0;
+  text-shadow: 0 2px 8px rgba(228, 197, 144, 0.10);
+  background: linear-gradient(90deg, var(--secondary-color) 80%, #fff0 100%);
+  border-radius: 8px 24px 8px 24px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(228, 197, 144, 0.08);
+}
+
+.footer-title i {
+  color: var(--third-color);
+  font-size: 1.7rem;
+  margin-right: 8px;
+  background: var(--primary-color);
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(228, 197, 144, 0.12);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.footer-title:hover i {
+  background: var(--third-color);
+  color: #fff;
+  transform: scale(1.15) rotate(-8deg);
+}
+
+footer.footer-bottom  {
+  padding: 10px;
+  font-weight: bolder;
+  background-color: var(--third-color);
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .footer-list li {
+    font-size: 0.97rem;
+    padding: 6px 8px;
+  }
+}

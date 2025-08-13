@@ -1,0 +1,10 @@
+#map {
+    padding: 50px 0px;
+    background: linear-gradient(135deg, #FFF4D6 0%, #E4C590 100%);
+padding: 50px 0px;
+}
+
+#map h2 {
+    font-size: 55px;
+    font-weight: bolder;
+}

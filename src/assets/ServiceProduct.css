@@ -1,0 +1,38 @@
+#service {
+    background: #FFFFFF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF4D6 100%); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    padding: 100px 0px ;
+}
+
+#service h2 {
+    font-weight: bolder;
+    font-size: 55px;
+    color: var(--color-title);
+}
+#service p {
+    font-size: 25px;
+    color: var(--color-text);
+}
+
+#service img {
+    border-radius: 20px;
+    border: 5px solid #333;
+    transition: all 0.5s;
+}
+
+#service img:hover {
+    border-radius: 20px;
+    border: 5px solid #ff8c00;
+    padding: 5px;
+}
+
+
+@media (max-width: 800px) {
+    #service .introduce {
+        margin-bottom: 25px !important;
+        text-align: center !important;
+    }
+}
+

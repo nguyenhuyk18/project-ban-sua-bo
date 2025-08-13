@@ -1,0 +1,141 @@
+/* CSS cho Offcanvas Menu */
+:root {
+    --primary-color: #FFFFFF;
+    --secondary-color: #FDF6E3;
+    --third-color: #E4C590;
+}
+
+.offcanvas {
+    background-color: var(--secondary-color);
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.offcanvas-header {
+    background-color: var(--third-color);
+    padding: 20px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.offcanvas-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2E2E2E;
+    letter-spacing: 1px;
+}
+
+.offcanvas .btn-close {
+    background-color: transparent;
+    border: none;
+    color: #2E2E2E;
+    opacity: 0.8;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.offcanvas .btn-close:hover {
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+.offcanvas .offcanvas-body {
+    padding: 20px;
+}
+
+.offcanvas .navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.offcanvas .nav-item {
+    margin: 10px 0;
+}
+
+.offcanvas .nav-link {
+    display: block;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #2E2E2E;
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.offcanvas .nav-link:hover {
+    background-color: var(--third-color);
+    color: var(--primary-color);
+    transform: translateX(10px);
+}
+
+/* Hiệu ứng gạch chân động */
+.offcanvas .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    left: 20px;
+    bottom: 10px;
+    transition: width 0.3s ease;
+}
+
+.offcanvas .nav-link:hover::after {
+    width: 30%;
+}
+
+/* Social Icons */
+.offcanvas .social {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.offcanvas .social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--third-color);
+    transition: all 0.3s ease;
+}
+
+.offcanvas .social a:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #D4A76A; /* Tông đậm hơn của --third-color */
+}
+
+/* Animation khi mở menu */
+.offcanvas .offcanvas.show {
+    animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .offcanvas {
+        width: 80% !important;
+    }
+
+    .offcanvas .nav-link {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .offcanvas .social a {
+        width: 40px;
+        height: 40px;
+    }
+}

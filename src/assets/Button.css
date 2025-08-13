@@ -1,0 +1,24 @@
+.btn-all {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--sixth-color) , var(--fourth-color) );
+  color: #fff !important;
+  font-weight: bold !important;
+  font-size: 1.1rem !important;
+  padding: 12px 32px !important;
+  border: none !important;
+  border-radius: 32px !important;
+  box-shadow: 0 4px 16px rgba(228, 197, 144, 0.18) !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  transition: background 0.25s, color 0.2s, transform 0.2s, box-shadow 0.2s !important;
+  cursor: pointer !important;
+  outline: none !important;
+  text-decoration: none !important;
+}
+
+.btn-all:hover , .btn-all:focus {
+  color: #fff !important;
+  transform: translateY(-2px) scale(1.05) !important;
+  box-shadow: 0 8px 24px rgba(228, 197, 144, 0.22) !important; 
+  text-decoration: none !important;
+}
