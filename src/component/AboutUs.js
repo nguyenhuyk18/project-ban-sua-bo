@@ -16,7 +16,7 @@ export default function AboutUs() {
                         </div>
                         <div className="col-md-6 introduce">
                             <h2>Thông Tin Về Sữa Bò</h2>
-                            <p>Sữa tươi được vắt từ những con bò khỏe mạnh, được chăm sóc và cung cấp nguồn thức ăn sạch, đầy đủ dinh dưỡng, đảm bảo an toàn tuyệt đối cho sức khỏe. <b>Chúng tôi đảm các yếu tố sau:</b> </p>
+                            <p>Sữa tươi được vắt từ những con bò khỏe mạnh, được chăm sóc và cung cấp nguồn thức ăn sạch, đầy đủ dinh dưỡng, đảm bảo an toàn tuyệt đối cho sức khỏe. <b>Chúng tôi đảm bảo các yếu tố sau:</b> </p>
                             <ol>
                                 <li><GiMilkCarton style={{ color: '#F1C27D' }} /> Sữa nóng (mới) được mang về mỗi ngày.</li>
                                 <li><FaLeaf style={{ color: '#6BBE44' }} /> Sữa tươi 100% không chất bảo quản.</li>
