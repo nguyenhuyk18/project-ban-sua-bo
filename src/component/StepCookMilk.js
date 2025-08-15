@@ -1,7 +1,7 @@
 import { GiMilkCarton, GiCookingPot } from "react-icons/gi";
 import { FaFireAlt, FaUtensilSpoon, FaRegSmileBeam } from "react-icons/fa";
 import { MdLocalDrink } from "react-icons/md";
-import suasaukhinau from '../assets/img/sua_bo_sau_nau.jpg'
+import suasaukhinau from '../assets/img/final-1.jpg'
 import '../assets/StepCookMilk.css'
 import { FaFaceGrinTongue } from "react-icons/fa6";
 import { FaTrophy } from "react-icons/fa";

@@ -35,7 +35,15 @@
 
 #result img {
     height: 700px;
-    object-fit: contain;
+    object-fit: cover;
+    border: 4px solid #333;
+    border-radius: 20px;
+    transition: all 0.5s;
+}
+
+#result img:hover {
+    padding: 5px;
+    border: 4px solid var(--fourth-color);
 }
 
 #result figcaption {
